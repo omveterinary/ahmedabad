@@ -22,6 +22,11 @@
   --success: #1E7F4F;
   --success-dot: #22A565;
   --danger: #B3412A;
+  --emergency: #C8322A;      /* 24x7 emergency accent: white text 5.2:1 */
+  --emergency-600: #A82820;
+  --emergency-50: #FCEBE8;
+  --emergency-ink: #B02A22;
+  --on-emergency: #FFFFFF;
   --focus: #7E5F10;
   --shadow-sm: 0 2px 6px rgb(38 34 27 / .06);
   --shadow: 0 2px 6px rgb(38 34 27 / .05), 0 16px 40px rgb(38 34 27 / .09);
@@ -40,6 +45,7 @@
   --bg: #13110D; --surface: #1B1813; --surface-2: #221E17; --text: #F3EDE1; --muted: #B5AC9C; --line: #342D22;
   --band: #0D0B08; --band-2: #1E1A13; --footer: #0B0907;
   --success: #5AD08F; --success-dot: #3CC47C; --danger: #F08A6E; --focus: #E2BE5E;
+  --emergency: #E5483A; --emergency-600: #F0604F; --emergency-50: #3A1714; --emergency-ink: #FF8A7A; --on-emergency: #FFFFFF;
   --shadow-sm: 0 2px 6px rgb(0 0 0 / .35); --shadow: 0 2px 6px rgb(0 0 0 / .3), 0 16px 40px rgb(0 0 0 / .4); --shadow-lg: 0 24px 48px rgb(0 0 0 / .55);
   color-scheme: dark;
 }
@@ -49,6 +55,7 @@
     --bg: #13110D; --surface: #1B1813; --surface-2: #221E17; --text: #F3EDE1; --muted: #B5AC9C; --line: #342D22;
     --band: #0D0B08; --band-2: #1E1A13; --footer: #0B0907;
     --success: #5AD08F; --success-dot: #3CC47C; --danger: #F08A6E; --focus: #E2BE5E;
+    --emergency: #E5483A; --emergency-600: #F0604F; --emergency-50: #3A1714; --emergency-ink: #FF8A7A; --on-emergency: #FFFFFF;
     --shadow-sm: 0 2px 6px rgb(0 0 0 / .35); --shadow: 0 2px 6px rgb(0 0 0 / .3), 0 16px 40px rgb(0 0 0 / .4); --shadow-lg: 0 24px 48px rgb(0 0 0 / .55);
     color-scheme: dark;
   }
@@ -435,4 +442,88 @@ address strong { color: var(--text); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
   .js .reveal, .js .gallery-grid .g-item { opacity: 1; transform: none; }
+}
+
+/* ==========================================================================
+   24x7 Emergency: a red accent used only for emergency cues, next to the brand gold
+   ========================================================================== */
+.pulse { background: #E5483A; animation-name: pulse-red; }
+@keyframes pulse-red { 0% { box-shadow: 0 0 0 0 rgb(229 72 58 / .7); } 70%, 100% { box-shadow: 0 0 0 10px rgb(229 72 58 / 0); } }
+.btn-emergency { background: var(--emergency); color: var(--on-emergency); box-shadow: 0 10px 24px rgb(200 50 42 / .3); }
+.btn-emergency:hover { background: var(--emergency-600); box-shadow: 0 14px 30px rgb(200 50 42 / .42); }
+.btn-emergency:hover .ic { animation: ring .55s ease; }
+
+/* Top bar + nav */
+.topbar strong { color: #fff; letter-spacing: .02em; }
+.topbar p { color: var(--band-text); }
+@media (max-width: 560px) { .topbar-more { display: none; } }
+.nav-links a.nav-emergency { color: var(--emergency-ink); }
+.nav-links a.nav-emergency:hover, .nav-links a.nav-emergency.active { color: var(--emergency-ink); background: var(--emergency-50); }
+
+/* Hero cues */
+.lead strong { color: var(--text); }
+.hero-facts .fact-emergency { background: var(--emergency); border-color: var(--emergency); color: var(--on-emergency); }
+.hero-facts .fact-emergency > span { color: rgb(255 255 255 / .88); }
+.fc-emergency .fc-icon { background: var(--emergency-50); color: var(--emergency-ink); }
+.fc-emergency strong { color: var(--emergency-ink); }
+
+/* Strip: four tiles (2 x 2 on tablets) */
+.strip-grid { grid-template-columns: repeat(4, 1fr); }
+.strip-emergency { border-color: color-mix(in srgb, var(--emergency) 35%, var(--line)); background: var(--emergency-50); }
+.strip-emergency .strip-icon { background: var(--emergency); color: var(--on-emergency); }
+.strip-item.strip-emergency strong a { color: var(--emergency-ink); }
+.strip-emergency:hover { border-color: var(--emergency); }
+@media (max-width: 1000px) { .strip-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .strip-grid { grid-template-columns: 1fr; } }
+
+/* Emergency section */
+.emergency { background: var(--surface); padding-top: 24px; }
+.emergency-panel { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; padding: 44px; border-radius: var(--r-lg); background: radial-gradient(ellipse at 0% 0%, color-mix(in srgb, var(--emergency) 10%, transparent), transparent 55%), var(--bg); border: 1px solid color-mix(in srgb, var(--emergency) 25%, var(--line)); box-shadow: var(--shadow); }
+.kicker-emergency { color: var(--emergency-ink); }
+.kicker-emergency::before { display: none; }
+.emergency-copy h2 { font-size: clamp(1.8rem, 3.6vw, 2.55rem); }
+.emergency-copy > p:not(.kicker) { color: var(--muted); font-size: 1.05rem; margin: 16px 0 24px; }
+.emergency-copy > p strong { color: var(--text); }
+.emergency-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.emergency-steps { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 14px; }
+.emergency-steps li { display: flex; gap: 14px; align-items: flex-start; }
+.emergency-steps li > span { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--gold-50); color: var(--gold-ink); font: 800 .95rem var(--font-head); }
+.emergency-steps strong { display: block; }
+.emergency-steps small { color: var(--muted); font-size: .9rem; }
+.emergency-signs { align-self: start; padding: 30px; border-radius: var(--r); background: var(--band); color: var(--band-text); }
+.emergency-signs h3 { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 1.1rem; margin-bottom: 16px; }
+.emergency-signs h3 .ic { color: #FF7A6B; }
+.emergency-signs ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.emergency-signs li { position: relative; padding-left: 24px; font-size: .95rem; line-height: 1.5; }
+.emergency-signs li::before { content: ""; position: absolute; left: 4px; top: .55em; width: 8px; height: 8px; border-radius: 50%; background: #E5483A; box-shadow: 0 0 0 4px rgb(229 72 58 / .18); }
+.emergency-note { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid rgb(255 255 255 / .12); color: var(--gold); font-weight: 600; font-size: .92rem; }
+@media (max-width: 960px) { .emergency-panel { grid-template-columns: 1fr; padding: 30px; } }
+@media (max-width: 560px) { .emergency-panel { padding: 22px 18px; } .emergency-actions .btn { width: 100%; } .emergency-signs { padding: 24px 20px; } }
+
+/* Services: emergency card */
+.service-emergency { border-color: color-mix(in srgb, var(--emergency) 30%, var(--line)); }
+.service-emergency .service-icon { background: var(--emergency-50); color: var(--emergency-ink); }
+.service-emergency:hover .service-icon { background: var(--emergency); color: var(--on-emergency); }
+.service-emergency::after { background: var(--emergency); }
+
+/* Doctor qualifications */
+.doctor-quals { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 10px; }
+.doctor-quals li { display: flex; flex-direction: column; padding: 12px 16px; border-left: 3px solid var(--gold); border-radius: 0 12px 12px 0; background: var(--gold-50); }
+.doctor-quals strong { color: var(--text); font-weight: 700; }
+.doctor-quals span { color: var(--muted); font-size: .88rem; }
+
+/* Visit: emergency badge above OPD hours */
+.emergency-badge { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; padding: 14px 16px; border-radius: 14px; background: var(--emergency-50); border: 1px solid color-mix(in srgb, var(--emergency) 30%, transparent); text-decoration: none; transition: border-color .2s, transform .25s var(--ease); }
+.emergency-badge:hover { border-color: var(--emergency); transform: translateY(-2px); }
+.emergency-badge strong { display: block; color: var(--emergency-ink); }
+.emergency-badge small { color: var(--muted); font-size: .84rem; }
+.hours-label { margin: 0 0 6px; color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.open-status.is-emergency { color: var(--emergency-ink); }
+.open-status.is-emergency::before { background: #E5483A; animation: pulse-red 2s infinite; }
+
+/* CTA + footer + mobile button */
+.cta-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 14px !important; padding: 6px 14px; border-radius: 999px; background: rgb(229 72 58 / .16); color: #FFB3A9 !important; font-weight: 700; font-size: .85rem; }
+.footer-emergency { color: #FF8A7A; }
+@media (max-width: 900px) {
+  .mobile-call { background: var(--emergency); color: var(--on-emergency); box-shadow: 0 14px 30px rgb(200 50 42 / .4); }
 }

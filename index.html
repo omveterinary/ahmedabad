@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Om Veterinary Hospital | Dogs &amp; Cats Hospital in Jodhpur, Ahmedabad</title>
-  <meta name="description" content="Om Veterinary Hospital Ahmedabad — an exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad, led by Dr Greeshma Patel (B.V.Sc &amp; A.H., 10+ years). Digital X-ray, sonography, in-house lab, ECG, surgery, home visits and teleconsultation. Call 097128 07771.">
+  <title>Om Veterinary Hospital | 24×7 Emergency Dog &amp; Cat Hospital, Jodhpur, Ahmedabad</title>
+  <meta name="description" content="24×7 emergency care for dogs and cats at Om Veterinary Hospital, Jodhpur, Ahmedabad. Dr Greeshma Patel, M.V.Sc. (Veterinary Surgery &amp; Radiology), 10+ years. Digital X-ray, sonography, in-house lab, ECG and surgery. Call 097128 07771 any time.">
   <meta name="theme-color" content="#FBF8F1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#13110D" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Om Veterinary Hospital Ahmedabad">
-  <meta property="og:description" content="Multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Diagnostics, surgery, home visits and teleconsultation.">
+  <meta property="og:title" content="Om Veterinary Hospital Ahmedabad · 24×7 Emergency">
+  <meta property="og:description" content="24×7 emergency care for dogs and cats in Jodhpur, Ahmedabad. Diagnostics, surgery, home visits and teleconsultation. Call 097128 07771.">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://omveterinary.github.io/">
-  <meta property="og:image" content="https://omveterinary.github.io/images/social-preview.jpg?v=2">
+  <meta property="og:image" content="https://omveterinary.github.io/images/social-preview.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="images/gallery/operation-theatre.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script>
     // Apply the saved theme before paint so the page never flashes the wrong colours.
     (function () { try { var t = localStorage.getItem("ovh-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {} document.documentElement.classList.add("js"); })();
@@ -40,7 +40,7 @@
       "https://omveterinary.github.io/images/gallery/operation-theatre.jpg",
       "https://omveterinary.github.io/images/gallery/reception.jpg"
     ],
-    "description": "Exclusive hospital for pets (dogs and cats) with digital X-ray, sonography, in-house laboratory, ECG, dermatology, cardiac examination, operation theatre with gaseous anaesthesia, major and minor surgeries including orthopaedic surgery, teleconsultation and home visits.",
+    "description": "Exclusive hospital for pets (dogs and cats) with 24x7 emergency care, digital X-ray, sonography, in-house laboratory, ECG, dermatology, cardiac examination, operation theatre with gaseous anaesthesia, major and minor surgeries including orthopaedic surgery, teleconsultation and home visits.",
     "telephone": "+91-97128-07771",
     "address": {
       "@type": "PostalAddress",
@@ -55,11 +55,20 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:30", "closes": "13:30" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "15:30", "closes": "21:30" }
     ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "emergency",
+      "telephone": "+91-97128-07771",
+      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" }
+    },
     "employee": {
       "@type": "Person",
       "name": "Dr Greeshma Patel",
-      "jobTitle": "Veterinarian",
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor of Veterinary Science and Animal Husbandry (B.V.Sc & A.H.)" }
+      "jobTitle": "Veterinary Surgeon",
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.V.Sc. in Veterinary Surgery and Radiology (Master of Veterinary Science)" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor of Veterinary Science and Animal Husbandry (B.V.Sc & A.H.)" }
+      ]
     },
     "sameAs": ["https://www.instagram.com/omveterinaryhospital_dogsncats/"]
   }
@@ -70,8 +79,9 @@
     "@type": "FAQPage",
     "mainEntity": [
       { "@type": "Question", "name": "Which animals do you treat?", "acceptedAnswer": { "@type": "Answer", "text": "The Ahmedabad hospital is exclusively for pets — dogs and cats." } },
-      { "@type": "Question", "name": "Who will examine my pet?", "acceptedAnswer": { "@type": "Answer", "text": "Your pet will be seen by Dr Greeshma Patel, B.V.Sc & A.H., who has more than 10 years of veterinary experience." } },
-      { "@type": "Question", "name": "Do I need an appointment?", "acceptedAnswer": { "@type": "Answer", "text": "Calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, call before you leave so the team can prepare." } },
+      { "@type": "Question", "name": "Do you handle emergencies at night and on holidays?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Emergency care for dogs and cats is available 24x7, including nights, Sundays and public holidays. Call 097128 07771 on your way so the team is ready when you arrive." } },
+      { "@type": "Question", "name": "Who will examine my pet?", "acceptedAnswer": { "@type": "Answer", "text": "Your pet will be seen by Dr Greeshma Patel, M.V.Sc. in Veterinary Surgery and Radiology and B.V.Sc & A.H., who has more than 10 years of veterinary experience." } },
+      { "@type": "Question", "name": "Do I need an appointment?", "acceptedAnswer": { "@type": "Answer", "text": "For routine visits, calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, come any time, day or night, and call on the way so the team can prepare." } },
       { "@type": "Question", "name": "Can tests and X-rays be done the same day?", "acceptedAnswer": { "@type": "Answer", "text": "The hospital has digital X-ray, sonography, ECG and an in-house laboratory, so most tests are done on site. Ask the doctor how long a specific result will take." } },
       { "@type": "Question", "name": "Do you offer home visits?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, home visits and teleconsultation are available. Call to check timing and whether your area is covered." } },
       { "@type": "Question", "name": "Where exactly is the hospital?", "acceptedAnswer": { "@type": "Answer", "text": "103, Ratnakar Halcyon, Jodhpur Gam Road, Jodhpur Village, Ahmedabad 380015." } }
@@ -105,6 +115,9 @@
       <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
       <symbol id="i-stetho" viewBox="0 0 24 24"><path d="M6 3H5v6a4 4 0 0 0 8 0V3h-1"/><path d="M9 13v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></symbol>
       <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+      <symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 18h14v3H5z"/><path d="M12 2v2M4.2 5.2l1.4 1.4M19.8 5.2l-1.4 1.4M2 12h2M20 12h2"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="i-moon-clock" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><path d="M15 3v3h3"/></symbol>
       <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
     </defs>
   </svg>
@@ -113,8 +126,8 @@
 
   <div class="topbar">
     <div class="container topbar-inner">
-      <p><span class="pulse" aria-hidden="true"></span> Pet emergency? Call before you travel so the team can get ready.</p>
-      <a href="tel:+919712807771">097128 07771</a>
+      <p><span class="pulse" aria-hidden="true"></span> <strong>24×7 Emergency</strong><span class="topbar-more"> · Dogs &amp; cats · Day and night, every day</span></p>
+      <a href="tel:+919712807771">Call 097128 07771</a>
     </div>
   </div>
 
@@ -126,8 +139,8 @@
         <span class="brand-name" aria-hidden="true">Veterinary<br>Hospital<small>(For dogs &amp; cats)</small></span>
       </a>
       <div class="nav-links" id="nav-links">
+        <a href="#emergency" class="nav-emergency">24×7 Emergency</a>
         <a href="#services">Services</a>
-        <a href="#facilities">Facilities</a>
         <a href="#gallery">Gallery</a>
         <a href="#doctor">Doctor</a>
         <a href="#reviews">Reviews</a>
@@ -157,22 +170,22 @@
         <div class="hero-copy">
           <p class="eyebrow"><b>Since 2013</b> Exclusive hospital for dogs &amp; cats · Jodhpur, Ahmedabad</p>
           <h1 id="hero-title">Gentle, expert care for the pets who are <em>family.</em></h1>
-          <p class="lead">Om Veterinary Hospital Ahmedabad is a multispeciality pet hospital with digital X-ray, sonography, an in-house laboratory, ECG and a fully equipped operation theatre — all under one roof.</p>
+          <p class="lead">Om Veterinary Hospital Ahmedabad is a multispeciality pet hospital with <strong>24×7 emergency care</strong>, digital X-ray, sonography, an in-house laboratory, ECG and a fully equipped operation theatre — all under one roof.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="tel:+919712807771">
               <svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>
               Book a visit: 097128 07771
             </a>
-            <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer">
-              <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
-              Get directions
+            <a class="btn btn-emergency btn-lg" href="#emergency">
+              <svg class="ic" aria-hidden="true"><use href="#i-siren"/></svg>
+              24×7 Emergency
             </a>
           </div>
           <ul class="hero-facts" aria-label="Highlights">
+            <li class="fact-emergency"><strong>24×7</strong><span>Emergency care</span></li>
             <li><strong><span data-count="4.9" data-dec="1">4.9</span> <span class="star" aria-hidden="true">★</span></strong><span>102 Google reviews</span></li>
             <li><strong><span data-count="4.8" data-dec="1">4.8</span> <span class="star" aria-hidden="true">★</span></strong><span>226 Justdial votes</span></li>
             <li><strong><span data-count="10">10</span>+ yrs</strong><span>Doctor's experience</span></li>
-            <li><strong><span data-count="3">3</span> cities</strong><span>Ahmedabad · Rajkot · Gandhidham</span></li>
           </ul>
         </div>
 
@@ -182,11 +195,11 @@
             <img src="images/gallery/operation-theatre.jpg" width="810" height="608" fetchpriority="high" alt="A small dog resting on the treatment table in the operation theatre at Om Veterinary Hospital Ahmedabad">
           </figure>
           <div class="hero-seal" aria-hidden="true">
-            <svg viewBox="0 0 112 112"><defs><path id="seal-path" d="M56 56m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><text><textPath href="#seal-path" textLength="268" lengthAdjust="spacing">Since 2013 · Dogs &amp; cats ·</textPath></text></svg>
+            <svg viewBox="0 0 112 112"><defs><path id="seal-path" d="M56 56m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><text><textPath href="#seal-path" textLength="268" lengthAdjust="spacing">24×7 Emergency · Since 2013 ·</textPath></text></svg>
             <img src="images/logo/logo-mark.png" width="387" height="512" alt="">
           </div>
           <div class="float-card fc-1" aria-hidden="true"><span class="fc-icon"><svg class="ic"><use href="#i-stetho"/></svg></span><div><strong>Diagnostics in-house</strong><small>X-ray · Sonography · Lab · ECG</small></div></div>
-          <div class="float-card fc-2" aria-hidden="true"><span class="fc-icon"><svg class="ic"><use href="#i-home"/></svg></span><div><strong>Home visits</strong><small>&amp; teleconsultation</small></div></div>
+          <div class="float-card fc-2 fc-emergency" aria-hidden="true"><span class="fc-icon"><svg class="ic"><use href="#i-siren"/></svg></span><div><strong>24×7 Emergency</strong><small>Day &amp; night, every day</small></div></div>
         </div>
       </div>
       <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 0s480-40 720 0v40H0z"/></svg>
@@ -197,7 +210,11 @@
       <div class="container strip-grid">
         <div class="strip-item reveal">
           <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span>
-          <div><strong>Open every day</strong><span>9:30 AM – 1:30 PM · 3:30 PM – 9:30 PM</span></div>
+          <div><strong>OPD every day</strong><span>9:30 AM – 1:30 PM · 3:30 PM – 9:30 PM</span></div>
+        </div>
+        <div class="strip-item strip-emergency reveal">
+          <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-siren"/></svg></span>
+          <div><strong><a href="tel:+919712807771">Emergency 24×7</a></strong><span>Nights, Sundays &amp; holidays too</span></div>
         </div>
         <div class="strip-item reveal">
           <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span>
@@ -206,6 +223,43 @@
         <div class="strip-item reveal">
           <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>
           <div><strong><a href="tel:+919712807771">097128 07771</a></strong><span>Appointments &amp; emergencies</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 24x7 Emergency -->
+    <section class="section emergency" id="emergency" aria-labelledby="emergency-title">
+      <div class="container">
+        <div class="emergency-panel">
+          <div class="emergency-copy reveal">
+            <p class="kicker kicker-emergency"><span class="pulse" aria-hidden="true"></span>24×7 emergency care</p>
+            <h2 id="emergency-title">Pet emergency? We're here day and night.</h2>
+            <p>Emergency care for dogs and cats is available <strong>24 hours a day, 7 days a week</strong>, including nights, Sundays and public holidays. With in-house X-ray, sonography, lab tests and an operation theatre, your pet can be diagnosed and treated without being moved elsewhere.</p>
+            <div class="emergency-actions">
+              <a class="btn btn-emergency btn-lg" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call now: 097128 07771</a>
+              <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/dir/?api=1&amp;destination=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+            </div>
+            <ol class="emergency-steps" aria-label="What to do in an emergency">
+              <li><span>1</span><div><strong>Call on the way</strong><small>Tell us what happened so the team is ready when you arrive.</small></div></li>
+              <li><span>2</span><div><strong>Keep your pet still and warm</strong><small>Carry small pets in a box or carrier; support the back of larger dogs.</small></div></li>
+              <li><span>3</span><div><strong>Bring what helps</strong><small>The packet of anything swallowed, current medicines and old reports.</small></div></li>
+            </ol>
+          </div>
+          <div class="emergency-signs reveal">
+            <h3><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>Come in straight away if your pet has</h3>
+            <ul>
+              <li>Difficulty breathing or choking</li>
+              <li>Collapse, fainting or a seizure (fit)</li>
+              <li>A road accident, fall or heavy bleeding</li>
+              <li>Swallowed poison, rat poison, chocolate or human medicine</li>
+              <li>A swollen, hard belly or retching without bringing anything up</li>
+              <li>Straining but unable to pass urine</li>
+              <li>Heatstroke: heavy panting, drooling, very hot body</li>
+              <li>Repeated vomiting or diarrhoea, especially with blood</li>
+              <li>Difficulty giving birth</li>
+            </ul>
+            <p class="emergency-note">Not sure if it's an emergency? Call 097128 07771, day or night, and the team will guide you.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -247,17 +301,17 @@
           <article class="service reveal">
             <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-cross"/></svg></span>
             <h3>Surgery &amp; orthopaedics</h3>
-            <p>All major and minor surgeries, including orthopaedic surgery, in an operation theatre with gaseous anaesthesia.</p>
+            <p>All major and minor surgeries, including orthopaedic surgery, by a postgraduate veterinary surgeon in an operation theatre with gaseous anaesthesia.</p>
+          </article>
+          <article class="service service-emergency reveal">
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-siren"/></svg></span>
+            <h3>24×7 emergency &amp; critical care</h3>
+            <p>Accidents, poisoning, breathing trouble and other emergencies, treated day and night with diagnostics and surgery on site.</p>
           </article>
           <article class="service reveal">
             <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg></span>
-            <h3>Home visits</h3>
-            <p>When travel is hard for your pet, the doctor can come to you. Call to check availability in your area.</p>
-          </article>
-          <article class="service reveal">
-            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span>
-            <h3>Teleconsultation</h3>
-            <p>Talk to the doctor remotely for follow-ups and advice on whether your pet needs to come in.</p>
+            <h3>Home visits &amp; teleconsultation</h3>
+            <p>When travel is hard for your pet, the doctor can come to you or advise by phone or video. Call to check availability.</p>
           </article>
           <article class="service reveal">
             <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-bowl"/></svg></span>
@@ -339,13 +393,13 @@
           </article>
           <article class="why reveal">
             <span class="why-num" aria-hidden="true">03</span>
-            <h3>A trusted Gujarat name</h3>
-            <p>Caring for pets since 2013. A branch of the well-known Om Veterinary Hospital of Saurashtra and Kutch, with hospitals in Rajkot and Gandhidham too.</p>
+            <h3>Open for emergencies 24×7</h3>
+            <p>Day or night, Sunday or holiday, there is always someone to answer the phone and treat your pet.</p>
           </article>
           <article class="why reveal">
             <span class="why-num" aria-hidden="true">04</span>
-            <h3>Care that reaches you</h3>
-            <p>Home visits and teleconsultation for pets who are old, anxious or too unwell to travel.</p>
+            <h3>A trusted Gujarat name</h3>
+            <p>Caring for pets since 2013. A branch of the well-known Om Veterinary Hospital of Saurashtra and Kutch, with hospitals in Rajkot and Gandhidham too.</p>
           </article>
         </div>
       </div>
@@ -357,17 +411,20 @@
         <!-- Swap the logo mark for a real portrait when one is available (images/doctor.jpg). -->
         <figure class="doctor-card reveal">
           <img src="images/logo/logo-mark.png" width="387" height="512" alt="">
-          <figcaption class="doctor-tag"><strong>Dr Greeshma Patel</strong><span>B.V.Sc &amp; A.H. · 10+ years</span></figcaption>
+          <figcaption class="doctor-tag"><strong>Dr Greeshma Patel</strong><span>M.V.Sc. (Surgery &amp; Radiology) · 10+ years</span></figcaption>
         </figure>
         <div class="doctor-copy reveal">
           <p class="kicker">Meet the doctor</p>
           <h2 id="doctor-title">Dr Greeshma Patel</h2>
-          <p class="doctor-qual">Bachelor of Veterinary Science and Animal Husbandry (B.V.Sc &amp; A.H.)</p>
-          <p class="doctor-bio">With more than 10 years of veterinary experience, Dr Greeshma Patel looks after the dogs and cats who visit Om Veterinary Hospital Ahmedabad. From a first puppy check-up to diagnostics and surgery, every visit starts with a careful examination and a clear explanation of what your pet needs.</p>
+          <ul class="doctor-quals" aria-label="Qualifications">
+            <li><strong>M.V.Sc. in Veterinary Surgery and Radiology</strong><span>Master of Veterinary Science</span></li>
+            <li><strong>B.V.Sc &amp; A.H.</strong><span>Bachelor of Veterinary Science and Animal Husbandry</span></li>
+          </ul>
+          <p class="doctor-bio">Dr Greeshma Patel holds a master's degree in Veterinary Surgery and Radiology and has more than 10 years of veterinary experience. That postgraduate training in surgery and imaging is put to work every day at Om Veterinary Hospital Ahmedabad: reading X-rays and sonography scans, planning surgery and handling emergencies, with a careful examination and a clear explanation of what your pet needs.</p>
           <ul class="doctor-facts" aria-label="About the doctor">
             <li><strong>10+ years</strong><span>Veterinary experience</span></li>
-            <li><strong>B.V.Sc &amp; A.H.</strong><span>Veterinary degree</span></li>
-            <li><strong>Dogs &amp; cats</strong><span>Exclusive pet practice</span></li>
+            <li><strong>M.V.Sc.</strong><span>Surgery &amp; Radiology</span></li>
+            <li><strong>24×7</strong><span>Emergency care</span></li>
           </ul>
           <a class="btn btn-primary" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Book a consultation</a>
         </div>
@@ -416,8 +473,10 @@
             103, Ratnakar Halcyon, Jodhpur Gam Road,<br>
             Jodhpur Village, Ahmedabad, Gujarat 380015
           </address>
+          <a class="emergency-badge" href="tel:+919712807771"><span class="pulse" aria-hidden="true"></span><span><strong>Emergency: open 24×7</strong><small>Nights, Sundays &amp; holidays · tap to call</small></span></a>
+          <p class="hours-label">OPD (regular consultation) hours</p>
           <table class="hours">
-            <caption class="sr-only">Opening hours</caption>
+            <caption class="sr-only">OPD hours</caption>
             <tbody>
               <tr data-day="1"><th scope="row">Monday</th><td>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</td></tr>
               <tr data-day="2"><th scope="row">Tuesday</th><td>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</td></tr>
@@ -429,7 +488,7 @@
             </tbody>
           </table>
           <p class="open-status" id="open-status" aria-live="polite"></p>
-          <p class="note">Hours can change on public holidays. For an emergency outside these hours, call first.</p>
+          <p class="note">OPD hours can change on public holidays. Emergency care stays open 24×7; please call on your way.</p>
           <div class="visit-actions">
             <a class="btn btn-primary" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call 097128 07771</a>
             <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Open in Google Maps</a>
@@ -474,12 +533,16 @@
             <p>The Ahmedabad hospital is exclusively for pets — dogs and cats.</p>
           </details>
           <details>
+            <summary>Do you handle emergencies at night and on holidays?</summary>
+            <p>Yes. Emergency care for dogs and cats is available 24×7, including nights, Sundays and public holidays. Call 097128 07771 on your way so the team is ready when you arrive.</p>
+          </details>
+          <details>
             <summary>Who will examine my pet?</summary>
-            <p>Your pet will be seen by Dr Greeshma Patel, B.V.Sc &amp; A.H., who has more than 10 years of veterinary experience.</p>
+            <p>Your pet will be seen by Dr Greeshma Patel, M.V.Sc. in Veterinary Surgery and Radiology and B.V.Sc &amp; A.H., who has more than 10 years of veterinary experience.</p>
           </details>
           <details>
             <summary>Do I need an appointment?</summary>
-            <p>Calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, call before you leave so the team can prepare.</p>
+            <p>For routine visits, calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, come any time, day or night, and call on the way so the team can prepare.</p>
           </details>
           <details>
             <summary>Can tests and X-rays be done the same day?</summary>
@@ -502,11 +565,12 @@
       <div class="container">
         <div class="cta-inner reveal">
           <div>
+            <p class="cta-badge"><span class="pulse" aria-hidden="true"></span>Emergency line open 24×7</p>
             <h2 id="cta-title">Is your pet unwell or due for a check-up?</h2>
-            <p>Call the hospital and the team will guide you on the next step.</p>
+            <p>Call any time, day or night, and the team will guide you on the next step.</p>
           </div>
           <div class="cta-actions">
-            <a class="btn btn-primary btn-lg" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call 097128 07771</a>
+            <a class="btn btn-emergency btn-lg" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call 097128 07771</a>
             <a class="btn btn-outline-light btn-lg" href="https://www.instagram.com/omveterinaryhospital_dogsncats/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Follow on Instagram</a>
           </div>
         </div>
@@ -522,11 +586,12 @@
           <span class="brand-om" aria-hidden="true">OM</span>
           <span class="brand-name" aria-hidden="true">Veterinary<br>Hospital<small>(For dogs &amp; cats)</small></span>
         </a>
-        <p>An exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Caring for pets since 2013.</p>
+        <p>An exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad, with 24×7 emergency care. Caring for pets since 2013.</p>
       </div>
       <div>
         <h3>Explore</h3>
         <ul class="footer-links">
+          <li><a href="#emergency">24×7 Emergency</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#doctor">Doctor</a></li>
@@ -541,7 +606,7 @@
       </div>
       <div>
         <h3>Hours</h3>
-        <p>Every day<br>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</p>
+        <p><strong class="footer-emergency">Emergency: 24×7</strong><br>OPD every day<br>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</p>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -550,9 +615,9 @@
     </div>
   </footer>
 
-  <a class="mobile-call" id="mobile-call" href="tel:+919712807771" aria-label="Call Om Veterinary Hospital">
+  <a class="mobile-call" id="mobile-call" href="tel:+919712807771" aria-label="Call Om Veterinary Hospital, emergency line open 24×7">
     <svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>
-    Call now
+    Call now · 24×7
   </a>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
@@ -565,6 +630,6 @@
     <button type="button" class="lb-nav lb-next" aria-label="Next photo"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button>
   </div>
 
-  <script src="script.js?v=4" defer></script>
+  <script src="script.js?v=5" defer></script>
 </body>
 </html>

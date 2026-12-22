@@ -55,7 +55,7 @@
   onScroll();
 
   // Stagger index for cards in a grid; restarts each row so later rows don't wait.
-  [[".strip-grid", 3], [".services-grid", 3], [".facility-list", 2], [".why-grid", 4], [".review-grid", 3], [".branch-grid", 3]].forEach(function (g) {
+  [[".strip-grid", 4], [".services-grid", 3], [".facility-list", 2], [".why-grid", 4], [".review-grid", 3], [".branch-grid", 3]].forEach(function (g) {
     var el = document.querySelector(g[0]);
     if (!el) return;
     Array.prototype.forEach.call(el.children, function (child, i) { child.style.setProperty("--i", String(i % g[1])); });
@@ -137,13 +137,14 @@
     document.querySelectorAll(".hours tr").forEach(function (tr) { tr.classList.toggle("today", Number(tr.dataset.day) === day); });
     var el = document.getElementById("open-status");
     var open = SLOTS.find(function (s) { return mins >= s[0] && mins < s[1]; });
+    // OPD follows the listed hours; emergency care is open 24x7, so "closed" never means unavailable.
     if (open) {
       el.className = "open-status is-open";
-      el.textContent = "Open now · closes at " + fmt(open[1]);
+      el.textContent = "OPD open now · closes at " + fmt(open[1]) + " · Emergency 24×7";
     } else {
       var next = SLOTS.find(function (s) { return mins < s[0]; });
-      el.className = "open-status is-closed";
-      el.textContent = "Closed now · opens at " + fmt((next || SLOTS[0])[0]) + (next ? " today" : " tomorrow") + ". For emergencies, call.";
+      el.className = "open-status is-emergency";
+      el.textContent = "Emergency care open now (24×7) · OPD opens at " + fmt((next || SLOTS[0])[0]) + (next ? " today" : " tomorrow");
     }
   }
   updateStatus();
