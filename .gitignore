@@ -7,3 +7,6 @@ images/photo_*.jpg
 
 # Google Business design sources and exports (kept locally)
 google-business/
+
+# Original logo uploads (the site uses the transparent PNGs made from them)
+images/logo/photo_*.jpg

@@ -3,24 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Om Veterinary Hospital Ahmedabad | Pet Hospital for Dogs &amp; Cats, Jodhpur</title>
-  <meta name="description" content="Om Veterinary Hospital Ahmedabad — an exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Digital X-ray, sonography, in-house lab, ECG, surgery, orthopaedics, home visits and teleconsultation. Call 097128 07771.">
-  <meta name="theme-color" content="#0E5E5A">
+  <title>Om Veterinary Hospital | Dogs &amp; Cats Hospital in Jodhpur, Ahmedabad</title>
+  <meta name="description" content="Om Veterinary Hospital Ahmedabad — an exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad, led by Dr Greeshma Patel (B.V.Sc &amp; A.H., 10+ years). Digital X-ray, sonography, in-house lab, ECG, surgery, home visits and teleconsultation. Call 097128 07771.">
+  <meta name="theme-color" content="#FBF8F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13110D" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Om Veterinary Hospital Ahmedabad">
   <meta property="og:description" content="Multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Diagnostics, surgery, home visits and teleconsultation.">
   <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://omveterinary.github.io/">
-  <meta property="og:image" content="https://omveterinary.github.io/images/social-preview.jpg">
+  <meta property="og:image" content="https://omveterinary.github.io/images/social-preview.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://omveterinary.github.io/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/gallery/operation-theatre.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script>
     // Apply the saved theme before paint so the page never flashes the wrong colours.
     (function () { try { var t = localStorage.getItem("ovh-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {} document.documentElement.classList.add("js"); })();
@@ -30,6 +33,13 @@
     "@context": "https://schema.org",
     "@type": "VeterinaryCare",
     "name": "Om Veterinary Hospital Ahmedabad",
+    "url": "https://omveterinary.github.io/",
+    "logo": "https://omveterinary.github.io/images/logo/logo-icon-192.png",
+    "image": [
+      "https://omveterinary.github.io/images/social-preview.jpg",
+      "https://omveterinary.github.io/images/gallery/operation-theatre.jpg",
+      "https://omveterinary.github.io/images/gallery/reception.jpg"
+    ],
     "description": "Exclusive hospital for pets (dogs and cats) with digital X-ray, sonography, in-house laboratory, ECG, dermatology, cardiac examination, operation theatre with gaseous anaesthesia, major and minor surgeries including orthopaedic surgery, teleconsultation and home visits.",
     "telephone": "+91-97128-07771",
     "address": {
@@ -40,15 +50,65 @@
       "postalCode": "380015",
       "addressCountry": "IN"
     },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur",
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:30", "closes": "13:30" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "15:30", "closes": "21:30" }
     ],
+    "employee": {
+      "@type": "Person",
+      "name": "Dr Greeshma Patel",
+      "jobTitle": "Veterinarian",
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor of Veterinary Science and Animal Husbandry (B.V.Sc & A.H.)" }
+    },
     "sameAs": ["https://www.instagram.com/omveterinaryhospital_dogsncats/"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Which animals do you treat?", "acceptedAnswer": { "@type": "Answer", "text": "The Ahmedabad hospital is exclusively for pets — dogs and cats." } },
+      { "@type": "Question", "name": "Who will examine my pet?", "acceptedAnswer": { "@type": "Answer", "text": "Your pet will be seen by Dr Greeshma Patel, B.V.Sc & A.H., who has more than 10 years of veterinary experience." } },
+      { "@type": "Question", "name": "Do I need an appointment?", "acceptedAnswer": { "@type": "Answer", "text": "Calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, call before you leave so the team can prepare." } },
+      { "@type": "Question", "name": "Can tests and X-rays be done the same day?", "acceptedAnswer": { "@type": "Answer", "text": "The hospital has digital X-ray, sonography, ECG and an in-house laboratory, so most tests are done on site. Ask the doctor how long a specific result will take." } },
+      { "@type": "Question", "name": "Do you offer home visits?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, home visits and teleconsultation are available. Call to check timing and whether your area is covered." } },
+      { "@type": "Question", "name": "Where exactly is the hospital?", "acceptedAnswer": { "@type": "Answer", "text": "103, Ratnakar Halcyon, Jodhpur Gam Road, Jodhpur Village, Ahmedabad 380015." } }
+    ]
   }
   </script>
 </head>
 <body>
+  <!-- Icon sprite: one stroked line style to match the logo's line art. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+      <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M12 11.5c-2.6 0-5 3.6-5 6 0 1.6 1.2 2.5 2.7 2.2 1-.2 1.5-.6 2.3-.6s1.3.4 2.3.6c1.5.3 2.7-.6 2.7-2.2 0-2.4-2.4-6-5-6z"/></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3"/><path d="M7.5 15h9"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M12 7v10M9 9.5h6M9.5 12.5h5M10 15.5h4"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.6a5 5 0 0 0-8.8-3.2A5 5 0 0 0 3.2 8.6c0 5.4 8.8 11 8.8 11s8.8-5.6 8.8-11z"/><path d="M3.6 12h4.2l1.7-2.6 2.6 5 1.8-2.4h6.4"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5A2.5 2.5 0 0 0 12 17"/></symbol>
+      <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></symbol>
+      <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 7 0 0 1-18 0z"/><path d="M7 19h10"/><path d="M9 9c0-1.7 1.1-3 2.6-3M13 8.5c0-2.2 1.5-3.8 3.4-3.8"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+      <symbol id="i-stetho" viewBox="0 0 24 24"><path d="M6 3H5v6a4 4 0 0 0 8 0V3h-1"/><path d="M9 13v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+    </defs>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="topbar">
@@ -60,32 +120,31 @@
 
   <header class="site-header" id="header">
     <nav class="container nav" aria-label="Main">
-      <a class="brand" href="#top" aria-label="Om Veterinary Hospital — home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="currentColor"/><g fill="#fff"><ellipse cx="13" cy="15" rx="3.2" ry="4"/><ellipse cx="20" cy="11.5" rx="3.2" ry="4"/><ellipse cx="27" cy="15" rx="3.2" ry="4"/><path d="M20 19c-5 0-9 5.5-9 9 0 2.5 2 3.5 4.5 3 2-.4 3-1 4.5-1s2.5.6 4.5 1c2.5.5 4.5-.5 4.5-3 0-3.5-4-9-9-9z"/></g></svg>
-        </span>
-        <span class="brand-text"><strong>Om Veterinary</strong><small>Hospital · Ahmedabad</small></span>
+      <a class="brand" href="#top" aria-label="Om Veterinary Hospital, for dogs and cats — home">
+        <img class="brand-mark" src="images/logo/logo-mark.png" width="387" height="512" alt="">
+        <span class="brand-om" aria-hidden="true">OM</span>
+        <span class="brand-name" aria-hidden="true">Veterinary<br>Hospital<small>(For dogs &amp; cats)</small></span>
       </a>
       <div class="nav-links" id="nav-links">
         <a href="#services">Services</a>
         <a href="#facilities">Facilities</a>
         <a href="#gallery">Gallery</a>
-        <a href="#why">Why us</a>
+        <a href="#doctor">Doctor</a>
         <a href="#reviews">Reviews</a>
         <a href="#visit">Visit</a>
         <a href="#faq">FAQ</a>
       </div>
       <div class="nav-actions">
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="ic i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="ic i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         </button>
         <a class="btn btn-primary nav-call" href="tel:+919712807771">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>
           Call now
         </a>
         <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
         </button>
       </div>
     </nav>
@@ -96,60 +155,38 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Exclusive hospital for dogs &amp; cats · Jodhpur, Ahmedabad</p>
+          <p class="eyebrow"><b>Since 2013</b> Exclusive hospital for dogs &amp; cats · Jodhpur, Ahmedabad</p>
           <h1 id="hero-title">Gentle, expert care for the pets who are <em>family.</em></h1>
           <p class="lead">Om Veterinary Hospital Ahmedabad is a multispeciality pet hospital with digital X-ray, sonography, an in-house laboratory, ECG and a fully equipped operation theatre — all under one roof.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="tel:+919712807771">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              <svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>
               Book a visit: 097128 07771
             </a>
             <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
               Get directions
             </a>
           </div>
           <ul class="hero-facts" aria-label="Highlights">
-            <li><strong>4.9 <span class="star" aria-hidden="true">★</span></strong><span>102 Google reviews</span></li>
-            <li><strong>4.8 <span class="star" aria-hidden="true">★</span></strong><span>226 Justdial votes</span></li>
-            <li><strong>3 cities</strong><span>Ahmedabad · Rajkot · Gandhidham</span></li>
+            <li><strong><span data-count="4.9" data-dec="1">4.9</span> <span class="star" aria-hidden="true">★</span></strong><span>102 Google reviews</span></li>
+            <li><strong><span data-count="4.8" data-dec="1">4.8</span> <span class="star" aria-hidden="true">★</span></strong><span>226 Justdial votes</span></li>
+            <li><strong><span data-count="10">10</span>+ yrs</strong><span>Doctor's experience</span></li>
+            <li><strong><span data-count="3">3</span> cities</strong><span>Ahmedabad · Rajkot · Gandhidham</span></li>
           </ul>
         </div>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="blob"></div>
-          <svg class="pet-illustration" viewBox="0 0 420 380">
-            <!-- Dog -->
-            <g transform="translate(40 70)">
-              <ellipse cx="120" cy="270" rx="120" ry="14" fill="#0E5E5A" opacity=".12"/>
-              <path d="M60 140c-28-6-46-40-34-66 8-18 30-12 38 6l10 24z" fill="#C98A52"/>
-              <path d="M190 140c28-6 46-40 34-66-8-18-30-12-38 6l-10 24z" fill="#C98A52"/>
-              <path d="M125 60c-55 0-85 42-85 92 0 30 14 52 34 64v40h102v-40c20-12 34-34 34-64 0-50-30-92-85-92z" fill="#E8B07A"/>
-              <ellipse cx="125" cy="178" rx="44" ry="36" fill="#F7DCC0"/>
-              <circle cx="96" cy="132" r="9" fill="#2B2118"/><circle cx="154" cy="132" r="9" fill="#2B2118"/>
-              <circle cx="99" cy="129" r="3" fill="#fff"/><circle cx="157" cy="129" r="3" fill="#fff"/>
-              <ellipse cx="125" cy="162" rx="16" ry="11" fill="#2B2118"/>
-              <path d="M125 173v12M110 190c8 8 22 8 30 0" stroke="#2B2118" stroke-width="5" fill="none" stroke-linecap="round"/>
-              <path d="M74 216c18 10 84 10 102 0v40H74z" fill="#0E5E5A"/>
-              <circle cx="125" cy="236" r="10" fill="#F2C14E"/>
-            </g>
-            <!-- Cat -->
-            <g transform="translate(250 150)">
-              <path d="M20 40L34 0l26 30zM130 40L116 0 90 30z" fill="#6E7F8D"/>
-              <path d="M25 34l9-22 13 16zM125 34l-9-22-13 16z" fill="#F4B7B7"/>
-              <ellipse cx="75" cy="78" rx="62" ry="54" fill="#8C9CA8"/>
-              <path d="M30 120c-6 40 8 70 45 70s51-30 45-70z" fill="#8C9CA8"/>
-              <ellipse cx="75" cy="160" rx="28" ry="26" fill="#DDE4E9"/>
-              <ellipse cx="52" cy="74" rx="8" ry="11" fill="#2E3A44"/><ellipse cx="98" cy="74" rx="8" ry="11" fill="#2E3A44"/>
-              <circle cx="54" cy="70" r="3" fill="#fff"/><circle cx="100" cy="70" r="3" fill="#fff"/>
-              <path d="M69 94h12l-6 7z" fill="#E88A8A"/>
-              <path d="M75 101v6M66 111c5 4 13 4 18 0M20 92l28 4M20 104l28-2M130 92l-28 4M130 104l-28-2" stroke="#2E3A44" stroke-width="3" fill="none" stroke-linecap="round"/>
-              <path d="M118 175c30 0 40-30 26-50" stroke="#8C9CA8" stroke-width="14" fill="none" stroke-linecap="round"/>
-            </g>
-            <path d="M60 50c0-10 14-14 18-4 4-10 18-6 18 4 0 12-18 22-18 22S60 62 60 50z" fill="#E4572E" opacity=".85"/>
-          </svg>
-          <div class="float-card fc-1"><span class="fc-icon">🩺</span><div><strong>Diagnostics in-house</strong><small>X-ray · Sonography · Lab · ECG</small></div></div>
-          <div class="float-card fc-2"><span class="fc-icon">🏠</span><div><strong>Home visits</strong><small>&amp; teleconsultation</small></div></div>
+        <div class="hero-art">
+          <div class="blob" aria-hidden="true"></div>
+          <figure class="hero-photo">
+            <img src="images/gallery/operation-theatre.jpg" width="810" height="608" fetchpriority="high" alt="A small dog resting on the treatment table in the operation theatre at Om Veterinary Hospital Ahmedabad">
+          </figure>
+          <div class="hero-seal" aria-hidden="true">
+            <svg viewBox="0 0 112 112"><defs><path id="seal-path" d="M56 56m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><text><textPath href="#seal-path" textLength="268" lengthAdjust="spacing">Since 2013 · Dogs &amp; cats ·</textPath></text></svg>
+            <img src="images/logo/logo-mark.png" width="387" height="512" alt="">
+          </div>
+          <div class="float-card fc-1" aria-hidden="true"><span class="fc-icon"><svg class="ic"><use href="#i-stetho"/></svg></span><div><strong>Diagnostics in-house</strong><small>X-ray · Sonography · Lab · ECG</small></div></div>
+          <div class="float-card fc-2" aria-hidden="true"><span class="fc-icon"><svg class="ic"><use href="#i-home"/></svg></span><div><strong>Home visits</strong><small>&amp; teleconsultation</small></div></div>
         </div>
       </div>
       <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 0s480-40 720 0v40H0z"/></svg>
@@ -158,16 +195,16 @@
     <!-- Quick strip -->
     <section class="strip" aria-label="Quick information">
       <div class="container strip-grid">
-        <div class="strip-item">
-          <span class="strip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div class="strip-item reveal">
+          <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span>
           <div><strong>Open every day</strong><span>9:30 AM – 1:30 PM · 3:30 PM – 9:30 PM</span></div>
         </div>
-        <div class="strip-item">
-          <span class="strip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div class="strip-item reveal">
+          <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span>
           <div><strong>Ratnakar Halcyon, Jodhpur</strong><span>Jodhpur Gam Road, Ahmedabad 380015</span></div>
         </div>
-        <div class="strip-item">
-          <span class="strip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <div class="strip-item reveal">
+          <span class="strip-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>
           <div><strong><a href="tel:+919712807771">097128 07771</a></strong><span>Appointments &amp; emergencies</span></div>
         </div>
       </div>
@@ -183,47 +220,47 @@
         </header>
         <div class="services-grid">
           <article class="service reveal">
-            <span class="service-icon">🐶</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></span>
             <h3>Puppy &amp; kitten care</h3>
-            <p>Puppy care and management: first check-ups, growth monitoring and guidance for new pet parents.</p>
+            <p>First check-ups, growth monitoring and guidance for new puppy and kitten parents.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🔬</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg></span>
             <h3>Diagnosis &amp; treatment</h3>
             <p>Disease diagnosis and treatment backed by in-house laboratory tests, so results reach the doctor quickly.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🩻</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span>
             <h3>Digital X-ray &amp; sonography</h3>
             <p>Digital X-ray and ultrasound imaging on site for fractures, internal problems and pregnancy checks.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">❤️</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span>
             <h3>Cardiac care &amp; ECG</h3>
             <p>Cardiac examination with ECG to check heart rhythm and plan treatment for heart conditions.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🐾</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg></span>
             <h3>Skin &amp; dermatology</h3>
             <p>Dermatological examination and treatment for itching, infections, hair loss and allergies.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🏥</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-cross"/></svg></span>
             <h3>Surgery &amp; orthopaedics</h3>
             <p>All major and minor surgeries, including orthopaedic surgery, in an operation theatre with gaseous anaesthesia.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🏠</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg></span>
             <h3>Home visits</h3>
             <p>When travel is hard for your pet, the doctor can come to you. Call to check availability in your area.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">📱</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span>
             <h3>Teleconsultation</h3>
             <p>Talk to the doctor remotely for follow-ups and advice on whether your pet needs to come in.</p>
           </article>
           <article class="service reveal">
-            <span class="service-icon">🦴</span>
+            <span class="service-icon"><svg class="ic" aria-hidden="true"><use href="#i-bowl"/></svg></span>
             <h3>Pet food &amp; accessories</h3>
             <p>Pet food and accessories available at the hospital, so you can pick up what your pet needs in one trip.</p>
           </article>
@@ -236,18 +273,18 @@
       <div class="container facilities-grid">
         <div class="facilities-copy reveal">
           <p class="kicker">Under one roof</p>
-          <h2 id="facilities-title">Ultramodern facilities, so you don't run between labs.</h2>
-          <p>Tests, imaging and surgery all happen inside the hospital. That means faster answers for you and less stress for your pet.</p>
-          <a class="btn btn-primary" href="tel:+919712807771">Ask about a test or procedure</a>
-          <div class="facility-photo"><img src="images/gallery/operation-theatre-thumb.jpg" width="720" height="540" loading="lazy" alt="Operation theatre at Om Veterinary Hospital Ahmedabad with anaesthesia machine and monitor"></div>
+          <h2 id="facilities-title">Tests, imaging and surgery in one place, so you don't run between labs.</h2>
+          <p>Everything happens inside the hospital. That means faster answers for you and less stress for your pet.</p>
+          <a class="btn btn-primary" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Ask about a test or procedure</a>
+          <div class="facility-photo"><img src="images/gallery/examination-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Examination room at Om Veterinary Hospital Ahmedabad with two electric examination tables"></div>
         </div>
-        <ul class="facility-list reveal" aria-label="Facilities">
-          <li><span>01</span><div><strong>Digital X-ray</strong><small>Clear images in minutes</small></div></li>
-          <li><span>02</span><div><strong>Sonography</strong><small>Ultrasound imaging</small></div></li>
-          <li><span>03</span><div><strong>In-house laboratory</strong><small>Blood and other tests on site</small></div></li>
-          <li><span>04</span><div><strong>ECG</strong><small>Heart rhythm checks</small></div></li>
-          <li><span>05</span><div><strong>Operation theatre</strong><small>Equipped with gaseous anaesthesia</small></div></li>
-          <li><span>06</span><div><strong>Pet store</strong><small>Food and accessories</small></div></li>
+        <ul class="facility-list" aria-label="Facilities">
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span><div><strong>Digital X-ray</strong><small>Clear images in minutes</small></div></li>
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg></span><div><strong>Sonography</strong><small>Ultrasound imaging</small></div></li>
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg></span><div><strong>In-house laboratory</strong><small>Blood and other tests on site</small></div></li>
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><div><strong>ECG</strong><small>Heart rhythm checks</small></div></li>
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-cross"/></svg></span><div><strong>Operation theatre</strong><small>Equipped with gaseous anaesthesia</small></div></li>
+          <li class="reveal"><span class="f-icon"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><strong>Pet store</strong><small>Food and accessories</small></div></li>
         </ul>
       </div>
     </section>
@@ -282,16 +319,6 @@
       </div>
     </section>
 
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-      <button type="button" class="lb-close" aria-label="Close photo">×</button>
-      <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">‹</button>
-      <figure>
-        <img alt="">
-        <figcaption></figcaption>
-      </figure>
-      <button type="button" class="lb-nav lb-next" aria-label="Next photo">›</button>
-    </div>
-
     <!-- Why us -->
     <section class="section" id="why" aria-labelledby="why-title">
       <div class="container">
@@ -301,21 +328,48 @@
         </header>
         <div class="why-grid">
           <article class="why reveal">
+            <span class="why-num" aria-hidden="true">01</span>
             <h3>Exclusively for pets</h3>
             <p>The hospital treats dogs and cats only, so the team, equipment and medicines are all set up for companion animals.</p>
           </article>
           <article class="why reveal">
+            <span class="why-num" aria-hidden="true">02</span>
             <h3>Multispeciality, one team</h3>
             <p>General medicine, diagnostics, dermatology, cardiac care and surgery, coordinated in one place.</p>
           </article>
           <article class="why reveal">
+            <span class="why-num" aria-hidden="true">03</span>
             <h3>A trusted Gujarat name</h3>
-            <p>A branch of the well-known Om Veterinary Hospital of Saurashtra and Kutch, with hospitals in Rajkot and Gandhidham too.</p>
+            <p>Caring for pets since 2013. A branch of the well-known Om Veterinary Hospital of Saurashtra and Kutch, with hospitals in Rajkot and Gandhidham too.</p>
           </article>
           <article class="why reveal">
+            <span class="why-num" aria-hidden="true">04</span>
             <h3>Care that reaches you</h3>
             <p>Home visits and teleconsultation for pets who are old, anxious or too unwell to travel.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctor -->
+    <section class="section doctor" id="doctor" aria-labelledby="doctor-title">
+      <div class="container doctor-grid">
+        <!-- Swap the logo mark for a real portrait when one is available (images/doctor.jpg). -->
+        <figure class="doctor-card reveal">
+          <img src="images/logo/logo-mark.png" width="387" height="512" alt="">
+          <figcaption class="doctor-tag"><strong>Dr Greeshma Patel</strong><span>B.V.Sc &amp; A.H. · 10+ years</span></figcaption>
+        </figure>
+        <div class="doctor-copy reveal">
+          <p class="kicker">Meet the doctor</p>
+          <h2 id="doctor-title">Dr Greeshma Patel</h2>
+          <p class="doctor-qual">Bachelor of Veterinary Science and Animal Husbandry (B.V.Sc &amp; A.H.)</p>
+          <p class="doctor-bio">With more than 10 years of veterinary experience, Dr Greeshma Patel looks after the dogs and cats who visit Om Veterinary Hospital Ahmedabad. From a first puppy check-up to diagnostics and surgery, every visit starts with a careful examination and a clear explanation of what your pet needs.</p>
+          <ul class="doctor-facts" aria-label="About the doctor">
+            <li><strong>10+ years</strong><span>Veterinary experience</span></li>
+            <li><strong>B.V.Sc &amp; A.H.</strong><span>Veterinary degree</span></li>
+            <li><strong>Dogs &amp; cats</strong><span>Exclusive pet practice</span></li>
+          </ul>
+          <a class="btn btn-primary" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Book a consultation</a>
         </div>
       </div>
     </section>
@@ -330,23 +384,23 @@
         </header>
         <div class="review-grid">
           <figure class="review reveal">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
             <blockquote>“Best pet clinic with fully equipped diagnostic facility &amp; kind nature of doctor.”</blockquote>
             <figcaption>Google review</figcaption>
           </figure>
           <figure class="review reveal">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
             <blockquote>“Overall, it’s a trusted place where your dogs will receive excellent care.”</blockquote>
             <figcaption>Google review</figcaption>
           </figure>
           <figure class="review reveal">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
             <blockquote>“Any time service available, staff and dr.”</blockquote>
             <figcaption>Google review</figcaption>
           </figure>
         </div>
         <div class="center reveal">
-          <a class="btn btn-ghost-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer">Read all reviews on Google</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer">Read all reviews on Google</a>
         </div>
       </div>
     </section>
@@ -362,7 +416,8 @@
             103, Ratnakar Halcyon, Jodhpur Gam Road,<br>
             Jodhpur Village, Ahmedabad, Gujarat 380015
           </address>
-          <table class="hours" aria-label="Opening hours">
+          <table class="hours">
+            <caption class="sr-only">Opening hours</caption>
             <tbody>
               <tr data-day="1"><th scope="row">Monday</th><td>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</td></tr>
               <tr data-day="2"><th scope="row">Tuesday</th><td>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</td></tr>
@@ -376,13 +431,17 @@
           <p class="open-status" id="open-status" aria-live="polite"></p>
           <p class="note">Hours can change on public holidays. For an emergency outside these hours, call first.</p>
           <div class="visit-actions">
-            <a class="btn btn-primary" href="tel:+919712807771">Call 097128 07771</a>
-            <a class="btn btn-ghost-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn btn-primary" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call 097128 07771</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Om+Veterinary+Hospital+Ahmedabad+Ratnakar+Halcyon+Jodhpur" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Open in Google Maps</a>
           </div>
         </div>
-        <div class="map reveal">
-          <iframe title="Map showing Om Veterinary Hospital, Ratnakar Halcyon, Jodhpur, Ahmedabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://maps.google.com/maps?q=Om%20Veterinary%20Hospital%20Ahmedabad%2C%20Ratnakar%20Halcyon%2C%20Jodhpur%20Gam%20Rd%2C%20Ahmedabad%20380015&amp;z=16&amp;output=embed"></iframe>
+        <!-- Map loads only on request, so Google's scripts don't slow every visit. -->
+        <div class="map reveal" id="map" data-src="https://maps.google.com/maps?q=Om%20Veterinary%20Hospital%20Ahmedabad%2C%20Ratnakar%20Halcyon%2C%20Jodhpur%20Gam%20Rd%2C%20Ahmedabad%20380015&amp;z=16&amp;output=embed">
+          <div class="map-placeholder">
+            <span class="map-pin" aria-hidden="true"><svg class="ic"><use href="#i-paw"/></svg></span>
+            <p><strong>Ratnakar Halcyon, Jodhpur Gam Road</strong><span>Jodhpur, Ahmedabad 380015</span></p>
+            <button class="btn btn-primary" type="button" id="map-load"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Show map</button>
+          </div>
         </div>
       </div>
     </section>
@@ -415,6 +474,10 @@
             <p>The Ahmedabad hospital is exclusively for pets — dogs and cats.</p>
           </details>
           <details>
+            <summary>Who will examine my pet?</summary>
+            <p>Your pet will be seen by Dr Greeshma Patel, B.V.Sc &amp; A.H., who has more than 10 years of veterinary experience.</p>
+          </details>
+          <details>
             <summary>Do I need an appointment?</summary>
             <p>Calling ahead on 097128 07771 is the best way to reduce your waiting time. For an emergency, call before you leave so the team can prepare.</p>
           </details>
@@ -435,37 +498,50 @@
     </section>
 
     <!-- CTA -->
-    <section class="cta" aria-labelledby="cta-title">
-      <div class="container cta-inner reveal">
-        <div>
-          <h2 id="cta-title">Is your pet unwell or due for a check-up?</h2>
-          <p>Call the hospital and the team will guide you on the next step.</p>
-        </div>
-        <div class="cta-actions">
-          <a class="btn btn-light btn-lg" href="tel:+919712807771">Call 097128 07771</a>
-          <a class="btn btn-outline-light btn-lg" href="https://www.instagram.com/omveterinaryhospital_dogsncats/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+    <section class="cta" id="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-inner reveal">
+          <div>
+            <h2 id="cta-title">Is your pet unwell or due for a check-up?</h2>
+            <p>Call the hospital and the team will guide you on the next step.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg" href="tel:+919712807771"><svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>Call 097128 07771</a>
+            <a class="btn btn-outline-light btn-lg" href="https://www.instagram.com/omveterinaryhospital_dogsncats/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Follow on Instagram</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="footer" id="footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-brand">Om Veterinary Hospital Ahmedabad</p>
-        <p>An exclusive multispeciality hospital for dogs and cats.</p>
+        <a class="footer-brand" href="#top" aria-label="Om Veterinary Hospital — back to top">
+          <img src="images/logo/logo-mark.png" width="387" height="512" alt="">
+          <span class="brand-om" aria-hidden="true">OM</span>
+          <span class="brand-name" aria-hidden="true">Veterinary<br>Hospital<small>(For dogs &amp; cats)</small></span>
+        </a>
+        <p>An exclusive multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Caring for pets since 2013.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#doctor">Doctor</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
       </div>
       <div>
         <h3>Contact</h3>
         <p><a href="tel:+919712807771">097128 07771</a><br>103, Ratnakar Halcyon, Jodhpur Gam Road, Jodhpur Village, Ahmedabad 380015</p>
+        <p style="margin-top:10px"><a href="https://www.instagram.com/omveterinaryhospital_dogsncats/" target="_blank" rel="noopener noreferrer">Instagram · @omveterinaryhospital_dogsncats</a></p>
       </div>
       <div>
         <h3>Hours</h3>
         <p>Every day<br>9:30 AM – 1:30 PM<br>3:30 PM – 9:30 PM</p>
-      </div>
-      <div>
-        <h3>Follow</h3>
-        <p><a href="https://www.instagram.com/omveterinaryhospital_dogsncats/" target="_blank" rel="noopener noreferrer">Instagram · @omveterinaryhospital_dogsncats</a></p>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -474,11 +550,21 @@
     </div>
   </footer>
 
-  <a class="mobile-call" href="tel:+919712807771" aria-label="Call Om Veterinary Hospital">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+  <a class="mobile-call" id="mobile-call" href="tel:+919712807771" aria-label="Call Om Veterinary Hospital">
+    <svg class="ic i-phone" aria-hidden="true"><use href="#i-phone"/></svg>
     Call now
   </a>
 
-  <script src="script.js?v=3" defer></script>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lb-close" aria-label="Close photo"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous photo"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" aria-label="Next photo"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </div>
+
+  <script src="script.js?v=4" defer></script>
 </body>
 </html>
