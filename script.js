@@ -55,7 +55,7 @@
   onScroll();
 
   // Stagger index for cards in a grid; restarts each row so later rows don't wait.
-  [[".strip-grid", 4], [".services-grid", 3], [".facility-list", 2], [".why-grid", 4], [".review-grid", 3], [".branch-grid", 3]].forEach(function (g) {
+  [[".strip-grid", 4], [".services-grid", 3], [".facility-list", 2], [".why-grid", 4], [".review-grid", 3], [".advanced-grid", 3], [".branch-grid", 3]].forEach(function (g) {
     var el = document.querySelector(g[0]);
     if (!el) return;
     Array.prototype.forEach.call(el.children, function (child, i) { child.style.setProperty("--i", String(i % g[1])); });
