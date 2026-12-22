@@ -1,3 +1,9 @@
 # Secrets: never commit
 .env
 .env.*
+
+# Original uploads (the site uses the optimised copies in images/gallery/)
+images/photo_*.jpg
+
+# Google Business design sources and exports (kept locally)
+google-business/

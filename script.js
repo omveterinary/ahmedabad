@@ -76,4 +76,55 @@
   setInterval(updateStatus, 60000);
 
   document.getElementById("year").textContent = String(new Date().getFullYear());
+
+  // Gallery filters.
+  var grid = document.getElementById("gallery-grid");
+  var chips = document.querySelectorAll(".gallery-filters .chip");
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      var f = chip.dataset.filter;
+      chips.forEach(function (c) { var on = c === chip; c.classList.toggle("active", on); c.setAttribute("aria-pressed", String(on)); });
+      grid.querySelectorAll(".g-item").forEach(function (li) { li.hidden = f !== "all" && li.dataset.cat !== f; });
+    });
+  });
+
+  // Lightbox with keyboard support (Esc, arrow keys) and focus return.
+  var lb = document.getElementById("lightbox");
+  var lbImg = lb.querySelector("img");
+  var lbCap = lb.querySelector("figcaption");
+  var current = 0, opener = null;
+  function visibleButtons() { return Array.prototype.filter.call(grid.querySelectorAll(".g-item button"), function (b) { return !b.closest(".g-item").hidden; }); }
+  function show(i) {
+    var list = visibleButtons();
+    current = (i + list.length) % list.length;
+    var b = list[current], img = b.querySelector("img");
+    lbImg.src = b.dataset.full;
+    lbImg.alt = img.alt;
+    lbCap.textContent = b.querySelector("span").textContent + " · " + (current + 1) + " / " + list.length;
+  }
+  function closeLb() { lb.hidden = true; document.body.style.overflow = ""; if (opener) opener.focus(); }
+  grid.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    opener = b;
+    show(visibleButtons().indexOf(b));
+    lb.hidden = false;
+    document.body.style.overflow = "hidden";
+    lb.querySelector(".lb-close").focus();
+  });
+  lb.querySelector(".lb-close").addEventListener("click", closeLb);
+  lb.querySelector(".lb-prev").addEventListener("click", function () { show(current - 1); });
+  lb.querySelector(".lb-next").addEventListener("click", function () { show(current + 1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function (e) {
+    if (lb.hidden) return;
+    if (e.key === "Escape") closeLb();
+    else if (e.key === "ArrowLeft") show(current - 1);
+    else if (e.key === "ArrowRight") show(current + 1);
+    else if (e.key === "Tab") {
+      var f = lb.querySelectorAll("button"), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
 })();

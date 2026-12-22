@@ -10,6 +10,12 @@
   <meta property="og:title" content="Om Veterinary Hospital Ahmedabad">
   <meta property="og:description" content="Multispeciality hospital for dogs and cats in Jodhpur, Ahmedabad. Diagnostics, surgery, home visits and teleconsultation.">
   <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://omveterinary.github.io/">
+  <meta property="og:image" content="https://omveterinary.github.io/images/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://omveterinary.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +69,7 @@
       <div class="nav-links" id="nav-links">
         <a href="#services">Services</a>
         <a href="#facilities">Facilities</a>
+        <a href="#gallery">Gallery</a>
         <a href="#why">Why us</a>
         <a href="#reviews">Reviews</a>
         <a href="#visit">Visit</a>
@@ -232,6 +239,7 @@
           <h2 id="facilities-title">Ultramodern facilities, so you don't run between labs.</h2>
           <p>Tests, imaging and surgery all happen inside the hospital. That means faster answers for you and less stress for your pet.</p>
           <a class="btn btn-primary" href="tel:+919712807771">Ask about a test or procedure</a>
+          <div class="facility-photo"><img src="images/gallery/operation-theatre-thumb.jpg" width="720" height="540" loading="lazy" alt="Operation theatre at Om Veterinary Hospital Ahmedabad with anaesthesia machine and monitor"></div>
         </div>
         <ul class="facility-list reveal" aria-label="Facilities">
           <li><span>01</span><div><strong>Digital X-ray</strong><small>Clear images in minutes</small></div></li>
@@ -243,6 +251,45 @@
         </ul>
       </div>
     </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Inside the hospital</p>
+          <h2 id="gallery-title">Take a look around before you visit.</h2>
+          <p>Clean treatment rooms, an in-house lab and a well-stocked pet store. Tap a photo to see it larger.</p>
+        </header>
+        <div class="gallery-filters reveal" role="group" aria-label="Filter photos">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="care" aria-pressed="false">Treatment &amp; care</button>
+          <button type="button" class="chip" data-filter="store" aria-pressed="false">Pet store &amp; lounge</button>
+        </div>
+        <ul class="gallery-grid" id="gallery-grid">
+          <li class="g-item g-wide" data-cat="care"><button type="button" data-full="images/gallery/operation-theatre.jpg"><img src="images/gallery/operation-theatre-thumb.jpg" width="720" height="540" loading="lazy" alt="Operation theatre with anaesthesia machine, patient monitor and a dog resting on the surgery table"><span>Operation theatre</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/in-house-laboratory.jpg"><img src="images/gallery/in-house-laboratory-thumb.jpg" width="720" height="540" loading="lazy" alt="In-house laboratory counter with diagnostic analysers"><span>In-house laboratory</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/treatment-room.jpg"><img src="images/gallery/treatment-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Treatment room with stainless steel tables and a microscope"><span>Treatment room</span></button></li>
+          <li class="g-item g-tall" data-cat="care"><button type="button" data-full="images/gallery/consultation-room.jpg"><img src="images/gallery/consultation-room-thumb.jpg" width="540" height="720" loading="lazy" alt="Consultation room with a height-adjustable examination table"><span>Consultation room</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/examination-room.jpg"><img src="images/gallery/examination-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Examination room with two electric examination tables"><span>Examination room</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/procedure-room.jpg"><img src="images/gallery/procedure-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Air-conditioned procedure room with examination tables and IV stands"><span>Procedure room</span></button></li>
+          <li class="g-item g-wide" data-cat="store"><button type="button" data-full="images/gallery/pet-food-store.jpg"><img src="images/gallery/pet-food-store-thumb.jpg" width="720" height="540" loading="lazy" alt="Pet store with leashes and collars on the wall and shelves of dog food"><span>Pet food store</span></button></li>
+          <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/reception.jpg"><img src="images/gallery/reception-thumb.jpg" width="720" height="540" loading="lazy" alt="Reception desk beside shelves of pet food, shampoos and treats"><span>Reception</span></button></li>
+          <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/pet-store.jpg"><img src="images/gallery/pet-store-thumb.jpg" width="720" height="540" loading="lazy" alt="Bright pet store with food, accessories and grooming products"><span>Pet store</span></button></li>
+          <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/pet-accessories.jpg"><img src="images/gallery/pet-accessories-thumb.jpg" width="720" height="540" loading="lazy" alt="Cat and dog food, toys, collars and leashes on display"><span>Food, toys &amp; accessories</span></button></li>
+          <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/waiting-lounge.jpg"><img src="images/gallery/waiting-lounge-thumb.jpg" width="720" height="540" loading="lazy" alt="Waiting lounge with a sofa next to pet treats and toys"><span>Waiting lounge</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+      <button type="button" class="lb-close" aria-label="Close photo">×</button>
+      <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">‹</button>
+      <figure>
+        <img alt="">
+        <figcaption></figcaption>
+      </figure>
+      <button type="button" class="lb-nav lb-next" aria-label="Next photo">›</button>
+    </div>
 
     <!-- Why us -->
     <section class="section" id="why" aria-labelledby="why-title">
