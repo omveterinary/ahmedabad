@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script>
     // Apply the saved theme before paint so the page never flashes the wrong colours.
     (function () { try { var t = localStorage.getItem("ovh-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {} document.documentElement.classList.add("js"); })();
@@ -266,13 +266,14 @@
           <button type="button" class="chip" data-filter="store" aria-pressed="false">Pet store &amp; lounge</button>
         </div>
         <ul class="gallery-grid" id="gallery-grid">
-          <li class="g-item g-wide" data-cat="care"><button type="button" data-full="images/gallery/operation-theatre.jpg"><img src="images/gallery/operation-theatre-thumb.jpg" width="720" height="540" loading="lazy" alt="Operation theatre with anaesthesia machine, patient monitor and a dog resting on the surgery table"><span>Operation theatre</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/operation-theatre.jpg"><img src="images/gallery/operation-theatre-thumb.jpg" width="720" height="540" loading="lazy" alt="Operation theatre with anaesthesia machine, patient monitor and a dog resting on the surgery table"><span>Operation theatre</span></button></li>
           <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/in-house-laboratory.jpg"><img src="images/gallery/in-house-laboratory-thumb.jpg" width="720" height="540" loading="lazy" alt="In-house laboratory counter with diagnostic analysers"><span>In-house laboratory</span></button></li>
           <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/treatment-room.jpg"><img src="images/gallery/treatment-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Treatment room with stainless steel tables and a microscope"><span>Treatment room</span></button></li>
-          <li class="g-item g-tall" data-cat="care"><button type="button" data-full="images/gallery/consultation-room.jpg"><img src="images/gallery/consultation-room-thumb.jpg" width="540" height="720" loading="lazy" alt="Consultation room with a height-adjustable examination table"><span>Consultation room</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/consultation-room.jpg"><img src="images/gallery/consultation-room-thumb.jpg" width="540" height="720" loading="lazy" alt="Consultation room with a height-adjustable examination table"><span>Consultation room</span></button></li>
           <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/examination-room.jpg"><img src="images/gallery/examination-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Examination room with two electric examination tables"><span>Examination room</span></button></li>
           <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/procedure-room.jpg"><img src="images/gallery/procedure-room-thumb.jpg" width="720" height="540" loading="lazy" alt="Air-conditioned procedure room with examination tables and IV stands"><span>Procedure room</span></button></li>
-          <li class="g-item g-wide" data-cat="store"><button type="button" data-full="images/gallery/pet-food-store.jpg"><img src="images/gallery/pet-food-store-thumb.jpg" width="720" height="540" loading="lazy" alt="Pet store with leashes and collars on the wall and shelves of dog food"><span>Pet food store</span></button></li>
+          <li class="g-item" data-cat="care"><button type="button" data-full="images/gallery/surgery-tables.jpg"><img src="images/gallery/surgery-tables-thumb.jpg" width="720" height="540" loading="lazy" alt="Treatment area with two height-adjustable surgery tables and IV stands"><span>Surgery tables</span></button></li>
+          <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/pet-food-store.jpg"><img src="images/gallery/pet-food-store-thumb.jpg" width="720" height="540" loading="lazy" alt="Pet store with leashes and collars on the wall and shelves of dog food"><span>Pet food store</span></button></li>
           <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/reception.jpg"><img src="images/gallery/reception-thumb.jpg" width="720" height="540" loading="lazy" alt="Reception desk beside shelves of pet food, shampoos and treats"><span>Reception</span></button></li>
           <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/pet-store.jpg"><img src="images/gallery/pet-store-thumb.jpg" width="720" height="540" loading="lazy" alt="Bright pet store with food, accessories and grooming products"><span>Pet store</span></button></li>
           <li class="g-item" data-cat="store"><button type="button" data-full="images/gallery/pet-accessories.jpg"><img src="images/gallery/pet-accessories-thumb.jpg" width="720" height="540" loading="lazy" alt="Cat and dog food, toys, collars and leashes on display"><span>Food, toys &amp; accessories</span></button></li>
@@ -478,6 +479,6 @@
     Call now
   </a>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>

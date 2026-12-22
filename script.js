@@ -80,11 +80,30 @@
   // Gallery filters.
   var grid = document.getElementById("gallery-grid");
   var chips = document.querySelectorAll(".gallery-filters .chip");
+  // Stagger index for the entrance animation, counted over visible tiles only.
+  function restagger() {
+    var n = 0;
+    grid.querySelectorAll(".g-item").forEach(function (li) { if (!li.hidden) li.style.setProperty("--i", String(n++)); });
+  }
+  restagger();
+  if ("IntersectionObserver" in window) {
+    var gio = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { grid.classList.add("in"); gio.disconnect(); }
+    }, { threshold: 0.08 });
+    gio.observe(grid);
+  } else {
+    grid.classList.add("in");
+  }
   chips.forEach(function (chip) {
     chip.addEventListener("click", function () {
       var f = chip.dataset.filter;
       chips.forEach(function (c) { var on = c === chip; c.classList.toggle("active", on); c.setAttribute("aria-pressed", String(on)); });
       grid.querySelectorAll(".g-item").forEach(function (li) { li.hidden = f !== "all" && li.dataset.cat !== f; });
+      restagger();
+      // Replay the entrance animation for the new set.
+      grid.classList.remove("in");
+      void grid.offsetWidth;
+      grid.classList.add("in");
     });
   });
 
