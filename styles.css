@@ -527,3 +527,9 @@ address strong { color: var(--text); }
 @media (max-width: 900px) {
   .mobile-call { background: var(--emergency); color: var(--on-emergency); box-shadow: 0 14px 30px rgb(200 50 42 / .4); }
 }
+
+/* WhatsApp (dark text on WhatsApp green: ~9:1) */
+.btn-whatsapp { background: #25D366; color: #08260F; box-shadow: 0 10px 24px rgb(37 211 102 / .25); }
+.btn-whatsapp:hover { background: #3BE07A; box-shadow: 0 14px 30px rgb(37 211 102 / .35); }
+.btn-whatsapp .ic { stroke-width: 2; }
+.mobile-call { white-space: nowrap; }
